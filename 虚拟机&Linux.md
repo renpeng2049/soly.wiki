@@ -21,3 +21,7 @@ CentOS7 去掉了ifconfig和iptables,改用ip 和firewalld替代
 
 ### samba
 samba服务实现linux与windows间的文件共享
+
+1. systemctl restart smb
+2. 防火墙放行，firewall-cmd --permanent --zone=public --add-service=samba
+1. smbclient -L localhost -U lxl
