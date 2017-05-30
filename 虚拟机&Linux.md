@@ -10,3 +10,7 @@ NAT网络模式使虚拟机通过主机上网，但是虚拟机对所有网络�
 虚拟机默认会在主机创建一个host-only网卡，虚拟机通过此网卡组建一个局域网，并且主机通过此网卡可以访问到虚拟机。  
 
 增加一块网卡，配置mac地址、uuid、ipaddr、netmask。
+
+# CentOS
+## CentOS7 新特性
+CentOS7 去掉了ifconfig和iptables,改用ip 和firewalld替代
