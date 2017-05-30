@@ -14,3 +14,7 @@ NAT网络模式使虚拟机通过主机上网，但是虚拟机对所有网络�
 # CentOS
 ## CentOS7 新特性
 CentOS7 去掉了ifconfig和iptables,改用ip 和firewalld替代
+
+### firewalld
++ 列出开放的端口，firewall-cmd --list-ports
++ 增加端口策略，firewall-cmd --zone=public --add-port=80/tcp --permanent
