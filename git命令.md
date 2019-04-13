@@ -3,3 +3,4 @@
 + git push origin local_branch:remote_branch  
 这个操作，local_branch必须为你本地存在的分支，remote_branch为远程分支，如果remote_branch不存在则会自动创建分支。  
 类似，git push origin :remote_branch，local_branch留空的话则是删除远程remote_branch分支。
++ git log --graph --decorate --oneline --simplify-by-decoration --all 查看分支图
