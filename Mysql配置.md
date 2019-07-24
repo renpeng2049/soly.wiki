@@ -4,3 +4,10 @@ GRANT ALL PRIVILEGES ON *.* TO 'renpeng'@'192.168.56.1' IDENTIFIED BY 'uxin.com'
 
 FLUSH PRIVILEGES;
 ````
+2. mysqldump
+````
+./mysqldump -h localhost -uroot -ptest  --databases cmdb  > cmdb.sql
+//参数-t no-create-info
+//参数-d no-data
+mysql -h localhost -u root -p test < /home/cmdb.sql --default-character-set=utf8　
+````
