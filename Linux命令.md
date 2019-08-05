@@ -7,4 +7,5 @@
 rpm -qa | grep ruby
 dpkg -l | grep ruby
 yum list installed | grep ruby
+yum list docker-ce --showduplicates |sort -r
 ````
