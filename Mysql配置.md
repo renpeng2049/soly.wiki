@@ -9,5 +9,5 @@ FLUSH PRIVILEGES;
 ./mysqldump -h localhost -uroot -ptest  --databases cmdb  > cmdb.sql
 //参数-t no-create-info
 //参数-d no-data
-mysql -h localhost -u root -p test < /home/cmdb.sql --default-character-set=utf8　
+mysql -h localhost -u root -p test < /home/cmdb.sql --default-character-set=utf8
 ````
