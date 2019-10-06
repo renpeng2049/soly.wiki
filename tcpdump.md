@@ -53,3 +53,6 @@ gateway,broadcast,less,greater
 -x/-xx/-X/-XX|以十六进制显示报文内容，各选项只有细微的差别，详见man文档
 -w|直接将信息写入文件，而不分析和打印出来
 expression|表达式
+
+# 命令实践
+tcpdump -i eth0 src host 10.10.10.10
