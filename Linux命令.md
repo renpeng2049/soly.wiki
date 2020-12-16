@@ -9,3 +9,4 @@ dpkg -l | grep ruby
 yum list installed | grep ruby
 yum list docker-ce --showduplicates |sort -r
 ````
+5. 文件夹查找，grep -wirn "eureka.client.serviceUrl.defaultZone" --include "*.properties" ./
