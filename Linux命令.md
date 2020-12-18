@@ -10,3 +10,4 @@ yum list installed | grep ruby
 yum list docker-ce --showduplicates |sort -r
 ````
 5. 文件夹查找，grep -wirn "eureka.client.serviceUrl.defaultZone" --include "*.properties" ./
+6. tcpdump -vvv -i any host 9.134.47.89 and 9.134.112.48 and port 2181
