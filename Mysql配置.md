@@ -9,5 +9,9 @@ FLUSH PRIVILEGES;
 ./mysqldump -h localhost -uroot -ptest  --databases cmdb  > cmdb.sql
 //参数-t no-create-info
 //参数-d no-data
+
+mysqldump -h localhost -uroot -pdevRoot1234 --set-gtid-purged=OFF  --databases wallet  > wallet.sql
+
 mysql -h localhost -u root -p test < /home/cmdb.sql --default-character-set=utf8
+
 ````
