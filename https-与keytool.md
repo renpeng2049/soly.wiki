@@ -1,4 +1,4 @@
-1. 生成jks
+### 生成jks
 ```
 ./keytool -genkey -alias springboot1 -storetype PKCS12 -keyalg RSA -keysize 2048 -keystore keystore.p12 -validity 3650
 ```
@@ -14,14 +14,14 @@ server.ssl.keyAlias=springboot1
 ```
 
 
-2. 导出证书
+### 导出证书
 ````
 ./keytool -export -alias springboot1 -storepass 123456 -file casserver.cer -keystore keystore.p12
 ````
 
 
 
-3. 导入trustcerts
+### 导入trustcerts
 到jre/lib/security目录
 ````
  ../../bin/keytool -import -trustcacerts -alias casclient -storepass changeit -file casserver.cer -keystore cacerts
