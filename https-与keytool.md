@@ -13,10 +13,12 @@ server.ssl.keyStoreType=PKCS12
 server.ssl.keyAlias=springboot1
 ```
 
+
 2. 导出证书
 ````
 ./keytool -export -alias springboot1 -storepass 123456 -file casserver.cer -keystore keystore.p12
 ````
+
 
 
 3. 导入trustcerts
