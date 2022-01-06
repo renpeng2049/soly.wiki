@@ -29,3 +29,14 @@ server.ssl.keyAlias=springboot1
 ```
  ../../bin/keytool -import -trustcacerts -alias casclient -storepass changeit -file casserver.cer -keystore cacerts
 ```
+
+
+4. openssl将key与证书转为p12
+````
+openssl pkcs12 -export -in local.fusionbank0813-base64.cer -inkey key.txt -out oftp.p12 -name  vb_fund_et
+````
+
+5. p12转keystore
+````
+keytool -importkeystore -srckeystore oftp.p12 -srcstoretype PKCS12 -deststoretype pkcs12 -srcstorepass 123456 -alias  vb_fund_et -deststorepass 123456 -destkeypass 123456 -destkeystore oftp.keystore
+````
