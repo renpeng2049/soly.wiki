@@ -6,3 +6,4 @@
 + git checkout . && git clean -df //放弃本地修改
 + git log --graph --decorate --oneline --simplify-by-decoration --all 查看分支图
 + git log --graph --decorate --oneline --all 
++ git config --local credential.helper store
