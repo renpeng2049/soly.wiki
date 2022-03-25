@@ -56,3 +56,4 @@ expression|表达式
 
 # 命令实践
 tcpdump -i eth0 src host 10.10.10.10
+tcpdump -i eth1 dst host 10.10.10.10 and dst port 3306
