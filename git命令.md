@@ -10,3 +10,8 @@
 + git config --local credential.helper store
 + git config --system --unset credential.helper
 + git credential-manager uninstall  --清除掉缓存在git中的用户名和密码
+
+
++ git submoudle update --init --recursive 
++ git submodule status
++ git submodule status --recursive
