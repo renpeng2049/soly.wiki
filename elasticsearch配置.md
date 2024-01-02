@@ -13,10 +13,10 @@ curl -X GET "localhost:9200/_cat/indices?v&pretty"
 ````
 
 ## 创建索引
+````
 curl -X PUT "localhost:9200/customer?pretty&pretty"
-
 curl -X PUT "localhost:9200/sit3_fund_db_analysis?pretty"
-
+````
 
 ## 插入一条数据
 ````
@@ -42,8 +42,9 @@ curl -X PUT "localhost:9200/fund_db_analysis/_doc/3?pretty" -H 'Content-Type: ap
 
 
 ## 删除索引
+````
 curl -X DELETE "localhost:9200/sit3_fund_db_analysis?pretty"
-
+````
 
 
 
@@ -65,8 +66,9 @@ curl -X PUT "localhost:9200/asset_price/_mapping?pretty" -H 'Content-Type: appli
 
 
 ## 查询索引mapping
+````
 curl -X GET "localhost:9200/sit3_fund_db_analysis/_mapping?pretty"
-
+````
 
 ## 其他
 1. 文件数和线程数不够
