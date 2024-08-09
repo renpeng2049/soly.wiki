@@ -4,6 +4,13 @@ GRANT ALL PRIVILEGES ON *.* TO 'renpeng'@'192.168.56.1' IDENTIFIED BY 'uxin.com'
 
 FLUSH PRIVILEGES;
 ````
+
+创建用户
+create user 'canal-rp'@'9.134.112.48' identified by 'canal';
+
+
+grant SELECT, REPLICATION SLAVE, REPLICATION CLIENT ON *.* to 'canal-rp'@'9.134.112.48' with grant option;
+
 2. mysqldump
 ````
 ./mysqldump -h localhost -uroot -ptest  --databases cmdb  > cmdb.sql
